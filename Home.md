@@ -1,0 +1,9 @@
+## 유용한 링크
+
+- [Ansible Setting Up SSH (Raspberry Pi) – Geek Tech Stuff](https://geektechstuff.com/2019/06/27/ansible-setting-up-ssh-raspberry-pi/)[How to Use SSH Password-Based Login in Ansible Using sshpass – Linux Hint](https://linuxhint.com/
+- [Ansible – Looking at commands & Playbooks (Raspberry Pi) – Geek Tech Stuff](https://geektechstuff.com/2019/06/27/ansible-looking-at-commands-playbooks-raspberry-pi/)
+
+### nmcli 링크
+
+- [CentOS nmcli 명령어로 정적 ip (Static IP) 설정하기](https://www.lesstif.com/system-admin/centos-nmcli-ip-static-ip-98926807.html)
+- [Linux: 33. Linux - nmcli를 이용한 고정 IP 설정](https://www.sysnet.pe.kr/Default.aspx?mode=2&sub=0&pageno=3&detail=1&wid=12370)
