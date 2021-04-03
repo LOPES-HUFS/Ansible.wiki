@@ -10,4 +10,4 @@
 
 ### sshpass
 
-- [How to Use SSH Password-Based Login in Ansible Using sshpass – Linux Hint](https://linuxhint.com/
+- [How to Use SSH Password-Based Login in Ansible Using sshpass – Linux Hint](https://linuxhint.com/how_to_use_sshpass_to_login_for_ansible/)
