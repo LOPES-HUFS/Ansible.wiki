@@ -11,3 +11,9 @@
 ### sshpass
 
 - [How to Use SSH Password-Based Login in Ansible Using sshpass – Linux Hint](https://linuxhint.com/how_to_use_sshpass_to_login_for_ansible/)
+
+### Prometheus
+
+- [Tutorial: Build a Prometheus Dashboard for K3s with Wio Terminal – The New Stack](https://thenewstack.io/tutorial-build-a-prometheus-dashboard-for-k3s-with-wio-terminal/)
+
+- [Prometheus + Grafana로 모니터링하기 (1) | Herren 기술블로그](https://herrenofficial.github.io/devops/2020/04/26/prometheus-with-grafana-1.html)
