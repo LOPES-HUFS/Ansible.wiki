@@ -7,6 +7,7 @@
 
 - [CentOS nmcli 명령어로 정적 ip (Static IP) 설정하기](https://www.lesstif.com/system-admin/centos-nmcli-ip-static-ip-98926807.html)
 - [Linux: 33. Linux - nmcli를 이용한 고정 IP 설정](https://www.sysnet.pe.kr/Default.aspx?mode=2&sub=0&pageno=3&detail=1&wid=12370)
+- [Linux Network Manager 를 제어하는 nmcli 명령어](https://www.lesstif.com/system-admin/linux-network-manager-nmcli-77955300.html)
 
 ### sshpass
 
