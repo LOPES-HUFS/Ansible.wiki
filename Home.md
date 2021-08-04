@@ -4,6 +4,7 @@
 - [Ansible – Looking at commands & Playbooks (Raspberry Pi) – Geek Tech Stuff](https://geektechstuff.com/2019/06/27/ansible-looking-at-commands-playbooks-raspberry-pi/)
 - [ansible.builtin.debug – Print statements during execution — Ansible Documentation](https://docs.ansible.com/ansible/latest/collections/ansible/builtin/debug_module.html)
 - [vicchi/ansible-pi-lockdown: Simple Ansible playbooks, roles and tasks to lock down and perform initial setup for a new Raspberry Pi.](https://github.com/vicchi/ansible-pi-lockdown)
+- [Rainyday :: [ansible] 교육 3일차](https://taesany.tistory.com/140?category=675528)
 
 
 ### nmcli
